@@ -60,6 +60,9 @@ const PRODUCTOS = [
   { id: 57, nombre: "Verdesitos",                   presentacion: "Paquete X 12",     descripcion: "Delicioso producto ideal para disfrutar y compartir.",                                                 precio: 17500, imagen: "img/verdesitos.jpeg" },
   { id: 58, nombre: "Yoguito",                      presentacion: "Paquete X 30",     descripcion: "Delicioso y cremoso yoguito para disfrutar bien frío.",                                                precio: 7000,  imagen: "img/yoguito.jpeg" },
   { id: 59, nombre: "Yogurt Bolsa",                 presentacion: "Paquete X 6",      descripcion: "Yogurt delicioso y refrescante, ideal para disfrutar en cualquier momento.",                            precio: 8500,  imagen: "img/yogurt.jpeg" },
+  { id: 60, nombre: "Gomas Navideñas",            presentacion: "Paquete X 20",      descripcion: "Deliciosas gomas navideñas para disfrutar durante la temporada.",                          precio: 10000,  imagen: "img/gomas.jpeg" }
+
+
 ];
 // Ordenar los productos alfabéticamente por nombre (A-Z)
 PRODUCTOS.sort((a, b) =>
